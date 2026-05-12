@@ -1,0 +1,19 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // entitlements/{uid}: per-user purchase ledger maintained by Cloud Functions.
+    // Clients can READ their own document (so the game UI can decide whether to grant
+    // Remove Ads or not), but they cannot WRITE — only the validated server flow can
+    // create or modify entitlements. This is the seam that stops a tampered client
+    // from forging a purchase.
+    match /entitlements/{uid} {
+      allow read: if request.auth != null && request.auth.uid == uid;
+      allow write: if false;
+
+      match /consumables/{transactionId} {
+        allow read: if request.auth != null && request.auth.uid == uid;
+        allow write: if false;
+      }
+    }
+  }
+}

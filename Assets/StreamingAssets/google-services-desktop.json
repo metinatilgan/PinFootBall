@@ -1,0 +1,31 @@
+{
+  "project_info": {
+    "project_number": "1093527878112",
+    "project_id": "pinfootball-f53f6",
+    "storage_bucket": "pinfootball-f53f6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1093527878112:ios:1ccef343206c14ff179385",
+        "android_client_info": {
+          "package_name": "com.metinatilgan.pinfootball"
+        }
+      },
+      "api_key": [
+        {
+          "current_key": "AIzaSyCzkhebeLIcPRNTwcfNb0ol3crPoaQ2xts"
+        }
+      ],
+      "services": {
+        "analytics_service": {
+          "status": 0
+        },
+        "appinvite_service": {
+          "status": 1
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

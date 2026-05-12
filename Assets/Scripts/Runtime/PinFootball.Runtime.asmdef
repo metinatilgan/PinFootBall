@@ -1,0 +1,20 @@
+{
+  "name": "PinFootball.Runtime",
+  "rootNamespace": "PinFootball",
+  "references": [
+    "Unity.InputSystem",
+    "Unity.LevelPlay",
+    "UnityEngine.Purchasing",
+    "UnityEngine.Purchasing.Stores",
+    "Purchasing.Common"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
